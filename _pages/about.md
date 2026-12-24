@@ -52,20 +52,19 @@ Hui-Ching Chuang is an Associate Professor in the Department of Statistics at Na
      </div>
    </details>
 
-   
-3. _Design Patent Similarity with ArcFace Metric Learning_ (with Yueh-Heng Wu)[\[paper\]](/files/DesignPatentSimilarity_ArcFace.pdf){:target="_blank"}[\[slide\]](/files/DesignPatent_15min_Slides.pdf){:target="_blank"}  
-   <details>
-     <summary>Abstract</summary>
-     <div class="abstract-body">
-       We introduce a large-scale image retrieval system for USPTO design patent drawings spanning 1976--2025. On the DeepPatent benchmark, our best-performing ConvNeXtV2 backbone achieves mAP scores of 0.819 and 0.649 on the Standard and Extended Galleries, respectively. Analyses of the embedding space further indicate that the learned representations capture patent-specific visual forms rather than merely reproducing USPC functional classifications. As a byproduct, we develop an entropy-based procedure for distinguishing photographic-style images from conventional patent drawings. The resulting framework enables end-to-end prior-art search and supports large-scale empirical analysis of design patents.
-     </div>
-   </details>
-
-4. _Systems of Equations for Expectiles_ (with O-Chia Chuang, Zaichao Du, and Pei Li) [\[paper\]](/files/Systems_of_Equations_for_Expectiles.pdf){:target="_blank"}[\[slide\]](/files/Systems_of_Equations_for_Expectiles_Slides.pdf){:target="_blank"}[\[package\]](https://github.com/hcchuang/ExpectSEE) <small>International Symposia on Nonparametric Statistics 2026\*, 28th Conference on the Theories and Practices of Securities and Financial Markets; NTU; TFA; TES; 6th Annual Meeting of Young Econometricians in Asia-Pacific\*. (\*Presented by <em>Zaichao Du, O-Chia Chuang</em>)</small>  
+3. _Systems of Equations for Expectiles_ (with O-Chia Chuang, Zaichao Du, and Pei Li) [\[paper\]](/files/Systems_of_Equations_for_Expectiles.pdf){:target="_blank"}[\[slide\]](/files/Systems_of_Equations_for_Expectiles_Slides.pdf){:target="_blank"}[\[package\]](https://github.com/hcchuang/ExpectSEE) <small>International Symposia on Nonparametric Statistics 2026\*, 28th Conference on the Theories and Practices of Securities and Financial Markets; NTU; TFA; TES; 6th Annual Meeting of Young Econometricians in Asia-Pacific\*. (\*Presented by <em>Zaichao Du, O-Chia Chuang</em>)</small>  
    <details>
      <summary>Abstract</summary>
      <div class="abstract-body">
       This paper develops a general framework for systems of equations for expectiles, encompassing seemingly unrelated regressions for expectiles and panel expectile models. We propose a two-stage estimator that accounts for contemporaneous dependence by augmenting each equation with the first-stage residuals from the other equations. For fixed-dimensional systems, we establish consistency and asymptotic normality and derive the asymptotic covariance matrix accounting for first-stage estimation error. For sparse high-dimensional systems with dependent observations, we apply the LASSO at both stages and establish conditions under which the feasible second-stage estimator achieves an estimation error bound of the same order as its infeasible counterpart. We further develop impulse response functions for expectiles. An application to weekly equity losses of fourteen global systemically important banks reveals asymmetric responses to past gains and losses and substantial reductions in residual correlations after accounting for contemporaneous dependence. We further document changes in cross-bank networks and impulse responses around COVID-19.  
+     </div>
+   </details>
+
+4. _Hawkish by Voice: Treasury Market Reactions to Fed Chair's Delivery_ (with Yueh-Heng Wu and Ju-Fang Yen)[\[ssrn\]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7367160){:target="_blank"}[\[slide\]](/files/fomcvoice_seminar.pdf){:target="_blank"}    
+   <details>
+     <summary>Abstract</summary>
+     <div class="abstract-body">
+       FOMC press conferences move financial markets through both words and vocal delivery. Studying 92 conferences from 2011 to 2026, we fine-tune WavLM to classify monetary policy stance from speech. To isolate delivery from verbal content, we pair each original sentence with a text-to-speech (TTS) reading of the same words. The duration-weighted human-minus-TTS difference in hawkish probability defines each speaker's voice gap, measured separately for the Chair and for non-chair speakers. Conditional on textual stance, financial sentiment, policy-rate surprises, and macro controls, a one-standard-deviation rise in the Chair's voice gap at mean economic policy uncertainty (EPU) predicts 0.104 to 0.954 percentage points higher three-day Treasury ETF returns. On the 91 televised conferences, these estimates remain similar when controlling for the Chair's negative facial expression. When EPU is high, a firmer Chair gap also coincides with lower VIX and VVIX and higher intraday one-year swap rates.
      </div>
    </details>
 
@@ -83,13 +82,13 @@ Hui-Ching Chuang is an Associate Professor in the Department of Statistics at Na
      </div>
    </details>
 
-6. _Hawkish by Voice: Treasury Market Reactions to Fed Chair's Delivery_ (with Yueh-Heng Wu and Ju-Fang Yen)[\[ssrn\]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7367160){:target="_blank"}[\[slide\]](/files/fomcvoice_seminar.pdf){:target="_blank"}    
+6. _Design Patent Similarity with ArcFace Metric Learning_ (with Yueh-Heng Wu)[\[paper\]](/files/DesignPatentSimilarity_ArcFace.pdf){:target="_blank"}[\[slide\]](/files/DesignPatent_15min_Slides.pdf){:target="_blank"}  
    <details>
      <summary>Abstract</summary>
      <div class="abstract-body">
-       FOMC press conferences move financial markets through both words and vocal delivery. Studying 92 conferences from 2011 to 2026, we fine-tune WavLM to classify monetary policy stance from speech. To isolate delivery from verbal content, we pair each original sentence with a text-to-speech (TTS) reading of the same words. The duration-weighted human-minus-TTS difference in hawkish probability defines each speaker's voice gap, measured separately for the Chair and for non-chair speakers. Conditional on textual stance, financial sentiment, policy-rate surprises, and macro controls, a one-standard-deviation rise in the Chair's voice gap at mean economic policy uncertainty (EPU) predicts 0.104 to 0.954 percentage points higher three-day Treasury ETF returns. On the 91 televised conferences, these estimates remain similar when controlling for the Chair's negative facial expression. When EPU is high, a firmer Chair gap also coincides with lower VIX and VVIX and higher intraday one-year swap rates.
+       We introduce a large-scale image retrieval system for USPTO design patent drawings spanning 1976--2025. On the DeepPatent benchmark, our best-performing ConvNeXtV2 backbone achieves mAP scores of 0.819 and 0.649 on the Standard and Extended Galleries, respectively. Analyses of the embedding space further indicate that the learned representations capture patent-specific visual forms rather than merely reproducing USPC functional classifications. As a byproduct, we develop an entropy-based procedure for distinguishing photographic-style images from conventional patent drawings. The resulting framework enables end-to-end prior-art search and supports large-scale empirical analysis of design patents.
      </div>
-   </details>  
+   </details>
 
 
 ## PUBLISHED PAPERS
